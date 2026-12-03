@@ -60,7 +60,6 @@
 </template>
 
 <script setup lang="ts">
-const optionsStore = useOptionsStore()
 const channelStore = useChannelStore()
 const menuStore = useMenuStore()
 
